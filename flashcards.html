@@ -1,0 +1,49 @@
+<!DOCTYPE html> 
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>FlashForge – Flashcards</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <div class="navbar">
+      <h1 class="logo">FlashForge</h1>
+      <nav>
+        <a href="index.html" class="nav-btn">Home</a>
+        <a href="flashcards.html" class="nav-btn">Flashcards</a>
+        <a href="quiz.html" class="nav-btn">Quiz</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <h2 class="page-title">Flashcards Manager</h2>
+    <div class="flex-container">
+      <div class="info-box form-box">
+        <label for="q">Question:</label><br>
+        <input id="q" type="text" placeholder="Enter Question"><br><br>
+        <label for="a">Answer:</label><br>
+        <input id="a" type="text" placeholder="Enter Answer"><br><br>
+        <input id="deck" type="text" placeholder="Deck Name"><br><br>
+        <button onclick="addCard(document.getElementById('q').value, document.getElementById('a').value, document.getElementById('deck').value)" class="orange-btn">Add Card</button>
+      </div>
+
+      <div class="info-box">
+        <h3>Decks:</h3>
+        <div id="decks" class="deck-container"></div>
+      </div>
+    </div>
+    <section id="cards-section" class="info-box">
+      <h2>Cards in Deck</h2>
+      <div id="cards"></div>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2025 FlashForge – Built for learners, by learners.</p>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>FlashForge – Quiz</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <div class="navbar">
+      <h1 class="logo">FlashForge</h1>
+      <nav>
+        <a href="index.html" class="nav-btn">Home</a>
+        <a href="flashcards.html" class="nav-btn">Flashcards</a>
+        <a href="quiz.html" class="nav-btn">Quiz</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="info-box">
+      <h2>Select Deck</h2>
+      <select id="quiz-deck"></select><br><br>
+      <button class="orange-btn" onclick="startQuiz(document.getElementById('quiz-deck').value)">Start Quiz</button>
+    </section>
+
+    <section id="quiz-area" class="info-box">
+      <h2>Quiz Mode</h2>
+      <p>Select a deck and start quiz to begin.</p>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2025 FlashForge – Built for learners, by learners.</p>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
